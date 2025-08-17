@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App tweaks */
+body { @apply text-slate-900 bg-slate-50; }
+.container { @apply max-w-2xl mx-auto p-4; }
+.card { @apply bg-white shadow-sm rounded-2xl p-6 border border-slate-200; }
+.btn { @apply inline-flex items-center justify-center rounded-xl px-4 py-2 border text-sm font-medium transition; }
+.btn-primary { @apply bg-blue-600 text-white border-blue-600 hover:bg-blue-700; }
+.btn-secondary { @apply bg-white text-slate-700 border-slate-300 hover:bg-slate-50; }
+.btn-disabled { @apply opacity-50 cursor-not-allowed; }
+.help { @apply text-slate-500 text-sm; }
+.error { @apply text-red-600 text-sm; }
+.label { @apply block text-sm font-medium mb-1; }
+.input { @apply w-full border border-slate-300 rounded-xl px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500; }
+.select, .textarea { @apply w-full border border-slate-300 rounded-xl px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-500; }
+.checkbox, .radio { @apply mr-2; }
+.progress { @apply w-full bg-slate-200 rounded-full h-2; }
+.progress-inner { @apply h-2 rounded-full bg-blue-600; }
